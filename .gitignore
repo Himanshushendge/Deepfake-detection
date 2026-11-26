@@ -1,1 +1,10 @@
 venv/
+activate/
+__pycache__/
+*.py[cod]
+log.django
+Deepfake_detection_using_deep_learning/.git_backup/
+Deepfake_detection_using_deep_learning/Django Application/db.sqlite3
+Deepfake_detection_using_deep_learning/Django Application/models/*.pt
+Deepfake_detection_using_deep_learning/Django Application/uploaded_videos/
+Thumbs.db
